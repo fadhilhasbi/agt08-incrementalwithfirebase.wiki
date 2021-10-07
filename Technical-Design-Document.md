@@ -47,7 +47,7 @@ Pada game ini mengimplementasikan fitur-fitur berikut:
 **RAM**: 1GB+  
 ### 2.2 Tools Used
 ![tools-used](https://user-images.githubusercontent.com/76690291/136304033-39af644e-5457-41f3-b027-4cc94ad8b93d.png)
-### 2.3 Engines & Middleware  
+### 2.3 Engines & Middleware
 Game ini dibuat menggunakan bantuan Unity game engine dengan project template 2D. Dan untuk mengatur sistem collect gold nya menggunakan script singleton untuk memudahkan pembuatan fitur tap dan auto collect didalam game.
 ### 2.4 File Format
 ![file-format](https://user-images.githubusercontent.com/76690291/136304036-5c851213-284c-430c-b36d-646940068a79.png)
@@ -78,6 +78,7 @@ Kita akan menggunakan implementation 1, karena penggunaan objectpool tidak baik 
 ### 4.1 Class Diagram
 ![class-diagram](https://user-images.githubusercontent.com/76690291/136304083-86107816-70e0-4ada-a44f-5ce03d055bee.png)
 ### 4.2 Activity Diagram
+![activity-diagram](https://user-images.githubusercontent.com/76690291/136304088-dc1f2a49-a741-4ce9-a7cd-95f99dff1f67.png)
 
 ## 5. Administrative Data
 ### 5.1 Server
@@ -86,7 +87,6 @@ Kita akan menggunakan implementation 1, karena penggunaan objectpool tidak baik 
 ![database](https://user-images.githubusercontent.com/76690291/136304043-44bed6d2-f009-4014-88e0-e3cc8735dff2.png)
 ### 5.3 Other
 ![other](https://user-images.githubusercontent.com/76690291/136304044-6c0e112c-7354-4479-b036-1a3dadecd305.png)
-![activity-diagram](https://user-images.githubusercontent.com/76690291/136304088-dc1f2a49-a741-4ce9-a7cd-95f99dff1f67.png)
 
 ## 6. Reusable Codes
 ### 6.1 Object Pools Module
