@@ -1,7 +1,7 @@
 # Technical Design Document - [Incremental Game]
 
 ## Content Version History
-
+![content-version-history](https://user-images.githubusercontent.com/76690291/136304030-7ed7e29f-ec58-4fd4-aee1-87afb39b9e3c.png)
 
 ## Table of Content  
 - [Technical Design Document - [Incremental Game]](#technical-design-document----incremental-game-)
@@ -15,25 +15,18 @@
     + [2.4 File Format](#24-file-format)
     + [2.5 Technical Code](#25-technical-code)
   * [3. Technical Feature](#3-technical-feature)
-    + [3.1 Menampilkan jumlah penambahan gold setiap di-tap dalam game](#31-menampilkan-jumlah-penambahan-gold-setiap-di-tap-dalam-game)
-    + [3.2 Feature B](#32-feature-b)
+    + [3.1 Menampilkan Jumlah Penambahan Gold Setiap di-Tap dalam Game](#31-menampilkan-jumlah-penambahan-gold-setiap-di-tap-dalam-game)
+    + [3.2 Menambahkan Unlock & Upgrade Resources dengan Cost Gold](#32-menambahkan-unlock---upgrade-resources-dengan-cost-gold)
   * [4. Technical Design](#4-technical-design)
-    + [4.1 System Architecture](#41-system-architecture)
-    + [4.2 Class Diagram](#42-class-diagram)
-    + [4.3 Database Diagram](#43-database-diagram)
+    + [4.1 Class Diagram](#41-class-diagram)
+    + [4.2 Activity Diagram](#42-activity-diagram)
   * [5. Administrative Data](#5-administrative-data)
     + [5.1 Server](#51-server)
     + [5.2 Database](#52-database)
     + [5.3 Other](#53-other)
   * [6. Reusable Codes](#6-reusable-codes)
-    + [6.1 Module 1](#61-module-1)
-    + [6.2 Module 2](#62-module-2)
+    + [6.1 Object Pools Module](#61-object-pools-module)
   * [7. Other Notes](#7-other-notes)
-
-
-
-
-
 
 
 ## 1. Introduction
@@ -53,14 +46,14 @@ Pada game ini mengimplementasikan fitur-fitur berikut:
 **Platform/OS**: Android 4.1 API level 16  
 **RAM**: 1GB+  
 ### 2.2 Tools Used
-
+![tools-used](https://user-images.githubusercontent.com/76690291/136304033-39af644e-5457-41f3-b027-4cc94ad8b93d.png)
 ### 2.3 Engines & Middleware  
 Game ini dibuat menggunakan bantuan Unity game engine dengan project template 2D. Dan untuk mengatur sistem collect gold nya menggunakan script singleton untuk memudahkan pembuatan fitur tap dan auto collect didalam game.
 ### 2.4 File Format
-
+![file-format](https://user-images.githubusercontent.com/76690291/136304036-5c851213-284c-430c-b36d-646940068a79.png)
 ### 2.5 Technical Code
 #### 2.5.1 Technical Specification  
-
+![technical-spesific](https://user-images.githubusercontent.com/76690291/136304039-701a63b8-49f6-4fba-90ff-4c5609ee4d43.png)
 
 ## 3. Technical Feature  
 ### 3.1 Menampilkan Jumlah Penambahan Gold Setiap di-Tap dalam Game
@@ -73,19 +66,27 @@ Dengan membuat gameobject khusus untuk menampilkan informasi penambahan gold mel
 #### 3.1.3 Selected Implementation
 Kita akan menggunakan implementation 1 yaitu fitur singleton pada script agar lebih simple dan penggunaannya tidak memakan banyak memori yang dapat mempengaruhi performa game nantinya. Selain itu, gameobject akan lebih terorganisir dengan baik.
 
-### 3.2 Menambahkan Unlock & Upgrade Resources
-#### 3.2.1 Implementation 1 - Membuat 
-#### 3.2.2 Implementation 2 - 
+### 3.2 Menambahkan Unlock & Upgrade Resources dengan Cost Gold
+#### 3.2.1 Implementation 1 - Membuat script ResourceController dan GameManager
+Fungsi dari script ResourceController dan GameManager adalah untuk mengetahui progress player diantaranya gold, role, dan level role yang dimiliki serta jumlah cost yang harus dimiliki untuk bisa unlock dan upgrade resource baru.
+#### 3.2.2 Implementation 2 - Menggunakan objectpool untuk memanggil resource baru
+Dengan menggunakan objectpool untuk memanggil gameobject berupa resource UI ketika dibutuhkan dengan metode GetObject.
 #### 3.2.3 Selected Implementation  
+Kita akan menggunakan implementation 1, karena penggunaan objectpool tidak baik dalam menginisiasi dan menyimpan progress user untuk properties yang penting. Selain itu, karena akan lebih mudah menerapkan implementation 1 dibanding implementation 2.
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
+![class-diagram](https://user-images.githubusercontent.com/76690291/136304083-86107816-70e0-4ada-a44f-5ce03d055bee.png)
 ### 4.2 Activity Diagram
 
 ## 5. Administrative Data
 ### 5.1 Server
+![server](https://user-images.githubusercontent.com/76690291/136304040-008d213a-7120-46db-8872-02d6286ff387.png)
 ### 5.2 Database
+![database](https://user-images.githubusercontent.com/76690291/136304043-44bed6d2-f009-4014-88e0-e3cc8735dff2.png)
 ### 5.3 Other
+![other](https://user-images.githubusercontent.com/76690291/136304044-6c0e112c-7354-4479-b036-1a3dadecd305.png)
+![activity-diagram](https://user-images.githubusercontent.com/76690291/136304088-dc1f2a49-a741-4ce9-a7cd-95f99dff1f67.png)
 
 ## 6. Reusable Codes
 ### 6.1 Object Pools Module
