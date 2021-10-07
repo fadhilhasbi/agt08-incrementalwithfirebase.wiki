@@ -11,12 +11,12 @@
   * [2. Technical Overview](#2-technical-overview)
     + [2.1 Target System Requirements](#21-target-system-requirements)
     + [2.2 Tools Used](#22-tools-used)
-    + [2.3 Engines & Middleware](#23-engines-and-middleware)
+    + [2.3 Engines and Middleware](#23-engines-and-middleware)
     + [2.4 File Format](#24-file-format)
     + [2.5 Technical Code](#25-technical-code)
   * [3. Technical Feature](#3-technical-feature)
     + [3.1 Menampilkan Jumlah Penambahan Gold Setiap di-Tap dalam Game](#31-menampilkan-jumlah-penambahan-gold-setiap-di-tap-dalam-game)
-    + [3.2 Menambahkan Unlock and Upgrade Resources dengan Cost Gold](#32-menambahkan-unlock-and-upgrade-resources-dengan-cost-gold)
+    + [3.2 Menambahkan Unlock dan Upgrade Resources dengan Cost Gold](#32-menambahkan-unlock-dan-upgrade-resources-dengan-cost-gold)
   * [4. Technical Design](#4-technical-design)
     + [4.1 Class Diagram](#41-class-diagram)
     + [4.2 Activity Diagram](#42-activity-diagram)
@@ -47,7 +47,7 @@ Pada game ini mengimplementasikan fitur-fitur berikut:
 **RAM**: 1GB+  
 ### 2.2 Tools Used
 ![tools-used](https://user-images.githubusercontent.com/76690291/136304033-39af644e-5457-41f3-b027-4cc94ad8b93d.png)
-### 2.3 Engines & Middleware
+### 2.3 Engines and Middleware
 Game ini dibuat menggunakan bantuan Unity game engine dengan project template 2D. Dan untuk mengatur sistem collect gold nya menggunakan script singleton untuk memudahkan pembuatan fitur tap dan auto collect didalam game.
 ### 2.4 File Format
 ![file-format](https://user-images.githubusercontent.com/76690291/136304036-5c851213-284c-430c-b36d-646940068a79.png)
@@ -66,7 +66,7 @@ Dengan membuat gameobject khusus untuk menampilkan informasi penambahan gold mel
 #### 3.1.3 Selected Implementation
 Kita akan menggunakan implementation 1 yaitu fitur singleton pada script agar lebih simple dan penggunaannya tidak memakan banyak memori yang dapat mempengaruhi performa game nantinya. Selain itu, gameobject akan lebih terorganisir dengan baik.
 
-### 3.2 Menambahkan Unlock & Upgrade Resources dengan Cost Gold
+### 3.2 Menambahkan Unlock dan Upgrade Resources dengan Cost Gold
 #### 3.2.1 Implementation 1 - Membuat script ResourceController dan GameManager
 Fungsi dari script ResourceController dan GameManager adalah untuk mengetahui progress player diantaranya gold, role, dan level role yang dimiliki serta jumlah cost yang harus dimiliki untuk bisa unlock dan upgrade resource baru.
 #### 3.2.2 Implementation 2 - Menggunakan objectpool untuk memanggil resource baru
