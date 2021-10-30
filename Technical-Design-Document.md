@@ -28,9 +28,7 @@
     + [4.1 Class Diagram](#41-class-diagram)
     + [4.2 Activity Diagram](#42-activity-diagram)
   * [5. Administrative Data](#5-administrative-data)
-    + [5.1 Server](#51-server)
-    + [5.2 Database](#52-database)
-    + [5.3 Other](#53-other)
+    + [5.1 Other](#51-other)
   * [6. Reusable Codes](#6-reusable-codes)
     + [6.1 Object Pools Module](#61-object-pools-module)
   * [7. Other Notes](#7-other-notes)
@@ -101,11 +99,7 @@ Kita akan menggunakan implementation 1, karena penggunaan objectpool tidak baik 
 ![activity-diagram](https://user-images.githubusercontent.com/76690291/139518996-bd969c19-2a16-4d3c-905e-3d3e3a7ad61f.png)
 
 ## 5. Administrative Data
-### 5.1 Server
-![server](https://user-images.githubusercontent.com/76690291/136304040-008d213a-7120-46db-8872-02d6286ff387.png)
-### 5.2 Database
-![database](https://user-images.githubusercontent.com/76690291/136304043-44bed6d2-f009-4014-88e0-e3cc8735dff2.png)
-### 5.3 Other
+### 5.1 Other
  **Item**| **Value**| **Note**
 |------|------|------|
 |Firebase Account|muhammad1900016050@webmail.ac.id||
