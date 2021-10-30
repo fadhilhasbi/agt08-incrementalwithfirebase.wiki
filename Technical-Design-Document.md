@@ -106,7 +106,11 @@ Kita akan menggunakan implementation 1, karena penggunaan objectpool tidak baik 
 ### 5.2 Database
 ![database](https://user-images.githubusercontent.com/76690291/136304043-44bed6d2-f009-4014-88e0-e3cc8735dff2.png)
 ### 5.3 Other
-![other](https://user-images.githubusercontent.com/76690291/136304044-6c0e112c-7354-4479-b036-1a3dadecd305.png)
+ **Item**| **Value**| **Note**
+|------|------|------|
+|Firebase Account|muhammad1900016050@webmail.ac.id||
+|Project ID| dilo---incremental-game-id91|
+|Project Number| 246048333549|
 
 ## 6. Reusable Codes
 ### 6.1 Object Pools Module
