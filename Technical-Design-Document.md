@@ -1,7 +1,14 @@
 # Technical Design Document - [Incremental Game]
 
 ## Content Version History
-![content-version-history](https://user-images.githubusercontent.com/76690291/136304030-7ed7e29f-ec58-4fd4-aee1-87afb39b9e3c.png)
+ **Time**| **Ver**| **Author**| **Changes/Improvement**
+|------|------|------|------|
+|04-10-2021|0.0|Fadhil|Initial Document|
+|04-10-2021|0.1|Fadhil|Add Technical Features & Tools Used|
+|04-10-2021|0.2|Fadhil|Add Additional Items|
+|05-10-2021|0.3|Fadhil|Add Reusable Codes|
+|05-10-2021|0.4|Fadhil|Add Local Save for User Progress Data|
+|06-10-2021|0.5|Fadhil|Change Local Save to Cloud Save using Firebase|
 
 ## Table of Content  
 - [Technical Design Document - [Incremental Game]](#technical-design-document----incremental-game-)
@@ -46,14 +53,27 @@ Pada game ini mengimplementasikan fitur-fitur berikut:
 **Platform/OS**: Android 4.1 API level 16  
 **RAM**: 1GB+  
 ### 2.2 Tools Used
-![tools-used](https://user-images.githubusercontent.com/76690291/136304033-39af644e-5457-41f3-b027-4cc94ad8b93d.png)
+ **Users**| **Tool**| **Use**
+|------|------|------|
+|Programmer|Unity|Version 2018.3.3f1|
+|Programmer|Firebase Unity SDK|Version 8.3.0|
+|Programmer|Android SDK|Build Tools 31|
+|Programmer|Visual Studio|Version 2019 16.10.4|
+|Programmer|.NET Framework|Version 4.x|
+
 ### 2.3 Engines and Middleware
 Game ini dibuat menggunakan bantuan Unity game engine dengan project template 2D. Dan untuk mengatur sistem collect gold nya menggunakan script singleton untuk memudahkan pembuatan fitur tap dan auto collect didalam game.
 ### 2.4 File Format
-![file-format](https://user-images.githubusercontent.com/76690291/136304036-5c851213-284c-430c-b36d-646940068a79.png)
+ **Assets**| **Code Script**| **Firebase Plugin**| **Google Services**| **Unity File**
+|------|------|------|------|------|
+.png| .cs| .dll| .json| .unity
+Image used in game| Game script| Plugin| Plugin| Main file Unity
+
 ### 2.5 Technical Code
 #### 2.5.1 Technical Specification  
-![technical-spesific](https://user-images.githubusercontent.com/76690291/136304039-701a63b8-49f6-4fba-90ff-4c5609ee4d43.png)
+**Platform**| **Programming Language**
+|------|------|
+PC/Android| C#
 
 ## 3. Technical Feature  
 ### 3.1 Menampilkan Jumlah Penambahan Gold Setiap di-Tap dalam Game
