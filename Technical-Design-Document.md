@@ -98,7 +98,7 @@ Kita akan menggunakan implementation 1, karena penggunaan objectpool tidak baik 
 ### 4.1 Class Diagram
 ![class-diagram](https://user-images.githubusercontent.com/76690291/136304083-86107816-70e0-4ada-a44f-5ce03d055bee.png)
 ### 4.2 Activity Diagram
-![activity-diagram](https://user-images.githubusercontent.com/76690291/136304088-dc1f2a49-a741-4ce9-a7cd-95f99dff1f67.png)
+![activity-diagram](https://user-images.githubusercontent.com/76690291/139518996-bd969c19-2a16-4d3c-905e-3d3e3a7ad61f.png)
 
 ## 5. Administrative Data
 ### 5.1 Server
